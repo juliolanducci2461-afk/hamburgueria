@@ -4,10 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        using System;
 
-public class MyProgram
-{
     public static void Main(string[] args)
     {
         Console.WriteLine("Seja bem-vindo a casa do hambúrguer!");
@@ -19,7 +16,7 @@ public class MyProgram
         int telefone;
 
         Console.WriteLine("Número de telefone: ");
-        telefone = int.Parse(Console.ReadLine());
+        telefone = (int)inputValue();
         string rua;
 
         Console.WriteLine("Nome da sua rua: ");
@@ -27,7 +24,7 @@ public class MyProgram
         int numeroCasa;
 
         Console.WriteLine("Número da casa: ");
-        numeroCasa = (int) inputValue();
+        numeroCasa = (int)inputValue();
         Console.WriteLine("Suas informações estão corretas? " + nome + ", " + telefone + ", " + rua + ", " + numeroCasa);
         string resposta;
 
@@ -46,7 +43,7 @@ public class MyProgram
         Console.WriteLine("================================================");
         int opcao;
 
-        opcao = (int) inputValue();
+        opcao = (int)inputValue();
         if (opcao == 1)
         {
         }
@@ -72,10 +69,17 @@ public class MyProgram
         }
         Console.WriteLine("Nossas opções de hamburguer: ");
     }
-    
-    
-    
+
+    // .NET can only read single characters or entire lines from the
+    // console. The following function safely reads a double value.
+    private static double inputValue()
+    {
+        double result;
+        while (!double.TryParse(Console.ReadLine(), out result)) ;
+        return result;
+    }
 }
 
     }
-}
+
+
