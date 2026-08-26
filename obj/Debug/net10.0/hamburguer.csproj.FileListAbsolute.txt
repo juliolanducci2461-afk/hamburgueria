@@ -1,0 +1,14 @@
+C:\Users\julio.landucci2461\Desktop\hamburguer\bin\Debug\net10.0\hamburguer.exe
+C:\Users\julio.landucci2461\Desktop\hamburguer\bin\Debug\net10.0\hamburguer.deps.json
+C:\Users\julio.landucci2461\Desktop\hamburguer\bin\Debug\net10.0\hamburguer.runtimeconfig.json
+C:\Users\julio.landucci2461\Desktop\hamburguer\bin\Debug\net10.0\hamburguer.dll
+C:\Users\julio.landucci2461\Desktop\hamburguer\bin\Debug\net10.0\hamburguer.pdb
+C:\Users\julio.landucci2461\Desktop\hamburguer\obj\Debug\net10.0\hamburguer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julio.landucci2461\Desktop\hamburguer\obj\Debug\net10.0\hamburguer.AssemblyInfoInputs.cache
+C:\Users\julio.landucci2461\Desktop\hamburguer\obj\Debug\net10.0\hamburguer.AssemblyInfo.cs
+C:\Users\julio.landucci2461\Desktop\hamburguer\obj\Debug\net10.0\hamburguer.csproj.CoreCompileInputs.cache
+C:\Users\julio.landucci2461\Desktop\hamburguer\obj\Debug\net10.0\hamburguer.dll
+C:\Users\julio.landucci2461\Desktop\hamburguer\obj\Debug\net10.0\refint\hamburguer.dll
+C:\Users\julio.landucci2461\Desktop\hamburguer\obj\Debug\net10.0\hamburguer.pdb
+C:\Users\julio.landucci2461\Desktop\hamburguer\obj\Debug\net10.0\hamburguer.genruntimeconfig.cache
+C:\Users\julio.landucci2461\Desktop\hamburguer\obj\Debug\net10.0\ref\hamburguer.dll
